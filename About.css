@@ -1,0 +1,21 @@
+
+
+.body{
+    background: rgb(38, 32, 32);
+}
+h1{
+    text-align: center;
+    margin-top: 20px;
+   margin-bottom: 60px;
+   background: rgb(233, 113, 133);
+   height: 80px;
+   color: white;
+}
+p{
+    padding-top: 50px;
+    text-align: center;
+    color: white;
+}
+.link{
+    color: white;
+}

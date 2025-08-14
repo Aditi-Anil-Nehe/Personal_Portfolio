@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: rgb(38, 32, 32);
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+   margin-bottom: 60px;
+   background: rgb(233, 113, 133);
+   height: 80px;
+   color: white;
+   
+}
+
+form{
+    height: 300px;
+    width: 60%;
+   margin: auto;
+    
+
+}
